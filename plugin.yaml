@@ -1,0 +1,14 @@
+name: hermes-tg-console
+label: Telegram Console
+kind: standalone
+version: 1.4.0
+manifest_version: 2
+author: ArsStels
+license: Apache-2.0
+description: >
+  Пульт в Telegram через одного бота: выбор агента (профиля) и его чатов,
+  подключение к существующему чату, потоковые ответы с обновлением ~раз в
+  секунду, отправка файлов и скриншотов агенту, экспорт диалога и истории
+  вызовов инструментов в HTML, одобрение опасных команд кнопками.
+provides_hooks: []
+provides_tools: []
